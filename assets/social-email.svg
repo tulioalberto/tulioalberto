@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 123 44" width="123" height="44" role="img" aria-label="Email">
+  <defs>
+    <linearGradient id="gemail" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0.78"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.6" y="0.6" width="121.8" height="42.8" rx="22.0" fill="url(#gemail)"/>
+  <rect x="0.6" y="0.6" width="121.8" height="42.8" rx="22.0" fill="none"
+        stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.2"/>
+  <g stroke="#E2E8F0" stroke-width="1.9" fill="none" stroke-linejoin="round" transform="translate(26,14.0)"><rect x="0.5" y="2" width="16" height="12" rx="2.4"/><path d="M1.5 4 L8.5 9.4 L15.5 4"/></g>
+  <text x="56" y="26.6" fill="#E2E8F0" font-family="'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif"
+        font-size="14" font-weight="650" letter-spacing="0.2">Email</text>
+</svg>

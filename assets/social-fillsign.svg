@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 44" width="148" height="44" role="img" aria-label="FillSign">
+  <defs>
+    <linearGradient id="gfillsign" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.78"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.6" y="0.6" width="146.8" height="42.8" rx="22.0" fill="url(#gfillsign)"/>
+  <rect x="0.6" y="0.6" width="146.8" height="42.8" rx="22.0" fill="none"
+        stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.2"/>
+  <g stroke="#FFFFFF" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(26,14.0)"><path d="M1 11 c2.5 -8 4.5 -9.5 5.5 -6 c1 3.5 -1.5 8.5 .5 9 c2 .5 3.5 -6 5.5 -6"/><path d="M1 15 H16"/></g>
+  <text x="56" y="26.6" fill="#FFFFFF" font-family="'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif"
+        font-size="14" font-weight="650" letter-spacing="0.2">FillSign</text>
+</svg>

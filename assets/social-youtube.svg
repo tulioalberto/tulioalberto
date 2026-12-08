@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 44" width="140" height="44" role="img" aria-label="YouTube">
+  <defs>
+    <linearGradient id="gyoutube" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#E11D2E"/>
+      <stop offset="100%" stop-color="#E11D2E" stop-opacity="0.78"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.6" y="0.6" width="138.8" height="42.8" rx="22.0" fill="url(#gyoutube)"/>
+  <rect x="0.6" y="0.6" width="138.8" height="42.8" rx="22.0" fill="none"
+        stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.2"/>
+  <g transform="translate(26,14.0)"><path d="M1 1 L14 8 L1 15 Z" fill="#FFFFFF"/></g>
+  <text x="56" y="26.6" fill="#FFFFFF" font-family="'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif"
+        font-size="14" font-weight="650" letter-spacing="0.2">YouTube</text>
+</svg>

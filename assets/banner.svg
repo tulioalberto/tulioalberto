@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Tulio Campos - Software Engineer, AI and Azure">
+  <defs>
+    <linearGradient id="bbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080D1C"/>
+      <stop offset="55%" stop-color="#0C1328"/>
+      <stop offset="100%" stop-color="#070B18"/>
+    </linearGradient>
+    <linearGradient id="bacc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#E879F9"/>
+    </linearGradient>
+    <linearGradient id="bname" x1="0" y1="0" x2="1" y2="0.6">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#DCE5FF"/>
+      <stop offset="100%" stop-color="#A5B4FC"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="18%" cy="22%" r="52%">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="82%" cy="78%" r="50%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowC" cx="74%" cy="26%" r="40%">
+      <stop offset="0%" stop-color="#D946EF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#D946EF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="1.2" fill="#8FA3D9" opacity="0.10"/>
+    </pattern>
+    <filter id="blur18" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="blur6" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <clipPath id="frame"><rect x="0" y="0" width="1200" height="300" rx="22"/></clipPath>
+
+    <style>
+      .rise { opacity:0; animation: rise .85s cubic-bezier(.2,.7,.3,1) forwards; }
+      .d1 { animation-delay:.10s } .d2 { animation-delay:.26s } .d3 { animation-delay:.42s }
+      .d4 { animation-delay:.56s } .d5 { animation-delay:.66s } .d6 { animation-delay:.76s }
+      .d7 { animation-delay:.86s } .d8 { animation-delay:.96s } .d9 { animation-delay:1.06s }
+      @keyframes rise { from{opacity:0; transform:translateY(14px)} to{opacity:1; transform:translateY(0)} }
+
+      .sweep { animation: sweep 2.6s cubic-bezier(.2,.7,.3,1) forwards; }
+      @keyframes sweep { from{ transform:scaleX(0) } to{ transform:scaleX(1) } }
+
+      .flow { stroke-dasharray: 7 150; animation: flow 3.6s linear infinite; }
+      .f2 { animation-delay:.5s } .f3 { animation-delay:1.0s } .f4 { animation-delay:1.5s }
+      .f5 { animation-delay:2.0s } .f6 { animation-delay:2.6s }
+      @keyframes flow { to { stroke-dashoffset: -157; } }
+
+      .breathe { animation: breathe 5s ease-in-out infinite; }
+      .b2 { animation-delay:.9s } .b3 { animation-delay:1.8s } .b4 { animation-delay:2.7s }
+      @keyframes breathe { 0%,100%{opacity:.45} 50%{opacity:1} }
+
+      .drift  { animation: drift 13s ease-in-out infinite; }
+      .drift2 { animation: drift2 17s ease-in-out infinite; }
+      @keyframes drift  { 0%,100%{transform:translate(0,0)} 50%{transform:translate(16px,-14px)} }
+      @keyframes drift2 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(-20px,12px)} }
+
+      @media (prefers-reduced-motion: reduce) {
+        .rise,.sweep,.flow,.breathe,.drift,.drift2 { animation: none; opacity:1; transform:none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="url(#bbg)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+    <rect width="1200" height="300" fill="url(#glowA)" class="drift"/>
+    <rect width="1200" height="300" fill="url(#glowB)" class="drift2"/>
+    <rect width="1200" height="300" fill="url(#glowC)"/>
+
+    <circle cx="952" cy="86" r="58" fill="#6366F1" opacity="0.16" filter="url(#blur18)" class="drift"/>
+    <circle cx="1056" cy="226" r="46" fill="#22D3EE" opacity="0.14" filter="url(#blur18)" class="drift2"/>
+
+    <!-- neural graph -->
+    <g opacity="0.95">
+      <g stroke="url(#bacc)" stroke-width="1.1" fill="none" opacity="0.22">
+        <path d="M852 78 L960 58 M852 78 L960 150 M852 150 L960 58 M852 150 L960 150 M852 150 L960 242 M852 222 L960 150 M852 222 L960 242"/>
+        <path d="M960 58 L1074 108 M960 150 L1074 108 M960 150 L1074 192 M960 242 L1074 192"/>
+        <path d="M1074 108 L1152 150 M1074 192 L1152 150"/>
+      </g>
+      <g stroke="url(#bacc)" stroke-width="2.1" fill="none" stroke-linecap="round">
+        <path d="M852 78 L960 58 L1074 108 L1152 150"  class="flow"/>
+        <path d="M852 150 L960 150 L1074 108 L1152 150" class="flow f2"/>
+        <path d="M852 222 L960 242 L1074 192 L1152 150" class="flow f3"/>
+        <path d="M852 150 L960 58 L1074 108 L1152 150"  class="flow f4"/>
+        <path d="M852 78 L960 150 L1074 192 L1152 150"  class="flow f5"/>
+        <path d="M852 222 L960 150 L1074 108 L1152 150" class="flow f6"/>
+      </g>
+      <g>
+        <circle cx="852" cy="78"  r="6.5" fill="#22D3EE" class="breathe"/>
+        <circle cx="852" cy="150" r="6.5" fill="#22D3EE" class="breathe b2"/>
+        <circle cx="852" cy="222" r="6.5" fill="#22D3EE" class="breathe b3"/>
+        <circle cx="960" cy="58"  r="7"   fill="#818CF8" class="breathe b2"/>
+        <circle cx="960" cy="150" r="7"   fill="#818CF8" class="breathe b4"/>
+        <circle cx="960" cy="242" r="7"   fill="#818CF8" class="breathe"/>
+        <circle cx="1074" cy="108" r="7.5" fill="#C084FC" class="breathe b3"/>
+        <circle cx="1074" cy="192" r="7.5" fill="#C084FC" class="breathe b2"/>
+        <circle cx="1152" cy="150" r="11"  fill="#E879F9" opacity="0.30" filter="url(#blur6)"/>
+        <circle cx="1152" cy="150" r="8.5" fill="#E879F9" class="breathe b4"/>
+      </g>
+    </g>
+
+    <!-- left content -->
+    <g class="rise d1">
+      <rect x="64" y="58" width="11" height="11" rx="2.5" fill="url(#bacc)"/>
+      <text x="88" y="68" fill="#8FA0CC" font-family="'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif"
+            font-size="11.5" font-weight="700" letter-spacing="3.4">SOFTWARE ENGINEER</text>
+    </g>
+
+    <text x="64" y="148" class="rise d2" fill="url(#bname)"
+          font-family="'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif"
+          font-size="60" font-weight="800" letter-spacing="-1.6">Túlio Campos</text>
+
+    <g class="rise d3">
+      <rect x="64" y="164" width="190" height="4" rx="2" fill="url(#bacc)" class="sweep" style="transform-origin:64px 166px"/>
+    </g>
+
+    <text x="64" y="202" class="rise d4" fill="#AFBEE4"
+          font-family="'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif"
+          font-size="18.5" font-weight="500">AI engineering · Azure cloud · Dynamics 365 &amp; Power Platform · .NET</text>
+
+    <g font-family="'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif" font-size="12" font-weight="650">
+      <g class="rise d5">
+        <rect x="64" y="226" width="86" height="30" rx="15" fill="#06B6D4" opacity="0.13"/>
+        <rect x="64" y="226" width="86" height="30" rx="15" fill="none" stroke="#22D3EE" stroke-width="1" opacity="0.45"/>
+        <text x="107" y="245.5" text-anchor="middle" fill="#A5F3FC">Azure</text>
+      </g>
+      <g class="rise d6">
+        <rect x="160" y="226" width="130" height="30" rx="15" fill="#06B6D4" opacity="0.13"/>
+        <rect x="160" y="226" width="130" height="30" rx="15" fill="none" stroke="#22D3EE" stroke-width="1" opacity="0.42"/>
+        <text x="225" y="245.5" text-anchor="middle" fill="#A5F3FC">Azure AI Foundry</text>
+      </g>
+      <g class="rise d7">
+        <rect x="300" y="226" width="118" height="30" rx="15" fill="#6366F1" opacity="0.14"/>
+        <rect x="300" y="226" width="118" height="30" rx="15" fill="none" stroke="#818CF8" stroke-width="1" opacity="0.42"/>
+        <text x="359" y="245.5" text-anchor="middle" fill="#C7D2FE">Copilot Studio</text>
+      </g>
+      <g class="rise d8">
+        <rect x="428" y="226" width="112" height="30" rx="15" fill="#A855F7" opacity="0.13"/>
+        <rect x="428" y="226" width="112" height="30" rx="15" fill="none" stroke="#C084FC" stroke-width="1" opacity="0.42"/>
+        <text x="484" y="245.5" text-anchor="middle" fill="#E9D5FF">Dynamics 365</text>
+      </g>
+      <g class="rise d9">
+        <rect x="550" y="226" width="104" height="30" rx="15" fill="#F59E0B" opacity="0.12"/>
+        <rect x="550" y="226" width="104" height="30" rx="15" fill="none" stroke="#FBBF24" stroke-width="1" opacity="0.40"/>
+        <text x="602" y="245.5" text-anchor="middle" fill="#FDE68A">.NET / C#</text>
+      </g>
+    </g>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="22" fill="none" stroke="#2A3A66" stroke-width="1.5" opacity="0.65"/>
+  </g>
+</svg>
