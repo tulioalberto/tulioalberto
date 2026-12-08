@@ -1,36 +1,87 @@
-<!--
 <div align="center">
-  <img height="150" src=""  />
+  <img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/banner.svg" alt="Túlio Campos — Software Engineer" width="100%" />
 </div>
--->
 
-<h1 align="center">Hi! 👋, My name is Túlio Campos</h1>
-<h3 align="center">A passionate backend developer.</h3>
-
-<img align="right" alt="Coding" width="400" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZHR2dDIwNWh3endmdml6dndsaDVzYjcwd2NkcXZyMmxmanhxbGR6ZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/s5Dz1RLK6r3kJ7vCOV/giphy.gif">
-
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=tuliocampos1&label=Profile%20views&color=0e75b6&style=flat" alt="tuliocampos1" /> </p>
-
--💬 Ask me about .Net C#, DDD architecture, JavaScript, Microsoft PowerPlatform and SQL Server.
-
--🌱 Knowledge about AzureDevOps and GitHub.
-
--💬 I speak english well 
-
--🌽 I love green corn
-
--✔️ Tenho conhecimento em C#, estrutura ASP.NET Web API, MVC, coleções, UML, Entity Framework, LINQ and Lambda GIT.
-
--📫 Reach me at **tulio.koca@gmail.com**
-
--▶️ Youtube: https://www.youtube.com/@nerdintech
-
-<h3 align="left">You can find me out here:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/tulio-alberto-da-rocha-campos/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/tulio-alberto-da-rocha-campos/" height="30" width="40" /></a>
-
+<p align="center">
+  <a href="https://www.linkedin.com/in/tulio-alberto-da-rocha-campos/"><img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/social-linkedin.svg" height="40" alt="LinkedIn" /></a>
+  <a href="https://fillsign.com.br"><img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/social-fillsign.svg" height="40" alt="FillSign" /></a>
+  <a href="https://www.youtube.com/@nerdintech"><img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/social-youtube.svg" height="40" alt="YouTube" /></a>
+  <a href="mailto:tulio.koca@gmail.com"><img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/social-email.svg" height="40" alt="Email" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=tuliocampos1&label=Profile%20views&color=6D28D9&style=flat-square" alt="Profile views" />
+</p>
+
+## <img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/icon-about.svg" height="21" /> About
+
+Software engineer working across .NET, Azure and the Microsoft business application stack.
+Most of what I build now puts AI where companies actually operate — inside CRM, ERP and document
+workflows — rather than in isolated demos.
+
+Based in Brazil, building with distributed teams in the US and Europe. Microsoft Certified across
+Azure and Power Platform, two of them at Expert level.
+
+## <img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/icon-build.svg" height="21" /> What I Build
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/highlights.svg" alt="What I build" width="100%" />
+</div>
+
+## <img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/icon-work.svg" height="21" /> Selected Work
+
+Shipped into production on enterprise systems.
+
+- **AI email triage** — inbound mail classified by a model and turned into routed cases.
+- **AI agent in the CRM** — an Azure AI Foundry model that researches a record and writes its findings back, deployed with Bicep.
+- **Sales budgeting platform** — a React and TypeScript Code App that replaced a spreadsheet process and feeds quotas into Dynamics 365.
+- **Directory sync** — a daily Microsoft Entra and 365 sync into CRM users, with AI resolving departments that don't map cleanly.
+- **Document automation** — contracts, statements of work and change orders generated, approved and signed end to end.
+- **ERP integration** — bidirectional sync between Dynamics 365 Finance &amp; Operations and an external platform, on Azure Functions and Service Bus.
+- **Test automation** — a Playwright suite and dashboard covering critical business flows.
+
+## <img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/icon-signature.svg" height="21" /> FillSign
+
+Founder and technical lead at **[FillSign](https://fillsign.com.br)**, a digital signature platform
+with a native Dynamics 365 and PCF integration.
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/ai-flow.svg" alt="FillSign AI signature pipeline" width="100%" />
+</div>
+
+- **AI document assistant** — ask questions about a contract in plain language, and generate new documents from existing templates.
+- **Automatic signature placement** — the model reads the document's layout and positions the signature, initials and date fields on its own. No dragging, no per-template setup.
+- **Native CRM integration** — the signature flow lives inside the records the team already works on.
+
+## <img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/icon-certified.svg" height="21" /> Microsoft Certifications
+
+<p align="center">
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/TulioCampos-6879/C43C8226EDEF0993?sharingId=9ABCC789639361BB" title="Microsoft Certified: Azure Solutions Architect Expert"><img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/cert-azure-solutions-architect.svg" width="188" alt="Azure Solutions Architect Expert" /></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/TulioCampos-6879/A0DF36C3EB72E155?sharingId=9ABCC789639361BB" title="Microsoft Certified: DevOps Engineer Expert"><img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/cert-devops-engineer.svg" width="188" alt="DevOps Engineer Expert" /></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/TulioCampos-6879/40473F8D90FAA06D?sharingId=9ABCC789639361BB" title="Microsoft Certified: Azure Virtual Desktop Specialty"><img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/cert-azure-virtual-desktop.svg" width="188" alt="Azure Virtual Desktop Specialty" /></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/TulioCampos-6879/F97671A3AD1AF372?sharingId=9ABCC789639361BB" title="Microsoft Certified: Azure Administrator Associate"><img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/cert-azure-administrator.svg" width="188" alt="Azure Administrator Associate" /></a>
+</p>
+
+<p align="center">
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/TulioCampos-6879/F6DA831FBC4FFF8A?sharingId=9ABCC789639361BB" title="Microsoft Certified: Azure Network Engineer Associate"><img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/cert-azure-network-engineer.svg" width="188" alt="Azure Network Engineer Associate" /></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/TulioCampos-6879/7570F09A1D39F169?sharingId=9ABCC789639361BB" title="Microsoft Certified: Power Platform Functional Consultant Associate"><img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/cert-power-platform-consultant.svg" width="188" alt="Power Platform Functional Consultant Associate" /></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/TulioCampos-6879/7F62689D73A7C1E9?sharingId=9ABCC789639361BB" title="Microsoft Certified: Azure Data Fundamentals"><img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/cert-azure-data-fundamentals.svg" width="188" alt="Azure Data Fundamentals" /></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/TulioCampos-6879/6271196F48BA7CAB?sharingId=9ABCC789639361BB" title="Microsoft Certified: Power Platform Fundamentals"><img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/cert-power-platform-fundamentals.svg" width="188" alt="Power Platform Fundamentals" /></a>
+</p>
+
+<p align="center"><sub>Click any badge to open the credential on Microsoft Learn.</sub></p>
+
+## <img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/icon-stack.svg" height="21" /> Tech Stack
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/stack.svg" alt="Tech stack" width="100%" />
+</div>
+
+## <img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/icon-contact.svg" height="21" /> Contact
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/tulio-alberto-da-rocha-campos/">LinkedIn</a> ·
+  <a href="https://fillsign.com.br">FillSign</a> ·
+  <a href="https://www.youtube.com/@nerdintech">YouTube</a> ·
+  <a href="mailto:tulio.koca@gmail.com">tulio.koca@gmail.com</a>
+</p>
