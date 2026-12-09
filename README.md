@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/banner.svg" alt="Túlio Campos — Software Engineer" width="100%" />
+  <a href="#!" tabindex="-1"><img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/banner.svg" alt="Túlio Campos — Software Engineer" width="100%" /></a>
 </div>
 
 <p align="center">
@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=tuliocampos1&label=Profile%20views&color=6D28D9&style=flat-square" alt="Profile views" />
+  <a href="#!" tabindex="-1"><img src="https://komarev.com/ghpvc/?username=tuliocampos1&label=Profile%20views&color=6D28D9&style=flat-square" alt="Profile views" /></a>
 </p>
 
-## <img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/icon-about.svg" height="21" /> About
+## <a href="#!" tabindex="-1"><img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/icon-about.svg" height="21" /></a> About
 
 Software engineer working across .NET, Azure and the Microsoft business application stack.
 Most of what I build now puts AI where companies actually operate — inside CRM, ERP and document
@@ -22,13 +22,13 @@ workflows — rather than in isolated demos.
 Based in Brazil, building with distributed teams in the US and Europe. Microsoft Certified across
 Azure and Power Platform, two of them at Expert level.
 
-## <img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/icon-build.svg" height="21" /> What I Build
+## <a href="#!" tabindex="-1"><img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/icon-build.svg" height="21" /></a> What I Build
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/highlights.svg" alt="What I build" width="100%" />
+  <a href="#!" tabindex="-1"><img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/highlights.svg" alt="What I build" width="100%" /></a>
 </div>
 
-## <img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/icon-work.svg" height="21" /> Selected Work
+## <a href="#!" tabindex="-1"><img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/icon-work.svg" height="21" /></a> Selected Work
 
 Shipped into production on enterprise systems.
 
@@ -40,20 +40,20 @@ Shipped into production on enterprise systems.
 - **ERP integration** — bidirectional sync between Dynamics 365 Finance &amp; Operations and an external platform, on Azure Functions and Service Bus.
 - **Test automation** — a Playwright suite and dashboard covering critical business flows.
 
-## <img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/icon-signature.svg" height="21" /> FillSign
+## <a href="#!" tabindex="-1"><img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/icon-signature.svg" height="21" /></a> FillSign
 
 Founder and technical lead at **[FillSign](https://fillsign.com.br)**, a digital signature platform
 with a native Dynamics 365 and PCF integration.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/ai-flow.svg" alt="FillSign AI signature pipeline" width="100%" />
+  <a href="#!" tabindex="-1"><img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/ai-flow.svg" alt="FillSign AI signature pipeline" width="100%" /></a>
 </div>
 
 - **AI document assistant** — ask questions about a contract in plain language, and generate new documents from existing templates.
 - **Automatic signature placement** — the model reads the document's layout and positions the signature, initials and date fields on its own. No dragging, no per-template setup.
 - **Native CRM integration** — the signature flow lives inside the records the team already works on.
 
-## <img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/icon-certified.svg" height="21" /> Microsoft Certifications
+## <a href="#!" tabindex="-1"><img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/icon-certified.svg" height="21" /></a> Microsoft Certifications
 
 <p align="center">
   <a href="https://learn.microsoft.com/api/credentials/share/pt-br/TulioCampos-6879/C43C8226EDEF0993?sharingId=9ABCC789639361BB" title="Microsoft Certified: Azure Solutions Architect Expert"><img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/cert-azure-solutions-architect.svg" width="188" alt="Azure Solutions Architect Expert" /></a>
@@ -71,13 +71,13 @@ with a native Dynamics 365 and PCF integration.
 
 <p align="center"><sub>Click any badge to open the credential on Microsoft Learn.</sub></p>
 
-## <img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/icon-stack.svg" height="21" /> Tech Stack
+## <a href="#!" tabindex="-1"><img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/icon-stack.svg" height="21" /></a> Tech Stack
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/stack.svg" alt="Tech stack" width="100%" />
+  <a href="#!" tabindex="-1"><img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/stack.svg" alt="Tech stack" width="100%" /></a>
 </div>
 
-## <img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/icon-contact.svg" height="21" /> Contact
+## <a href="#!" tabindex="-1"><img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/icon-contact.svg" height="21" /></a> Contact
 
 <p align="center">
   <a href="https://www.linkedin.com/in/tulio-alberto-da-rocha-campos/">LinkedIn</a> ·
