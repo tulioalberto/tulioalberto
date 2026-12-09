@@ -19,8 +19,6 @@ Software engineer working across .NET, Azure and the Microsoft business applicat
 Most of what I build now puts AI where companies actually operate — inside CRM, ERP and document
 workflows — rather than in isolated demos.
 
-Based in Brazil, building with distributed teams in the US and Europe. Microsoft Certified across
-Azure and Power Platform, two of them at Expert level.
 
 ## <a href="#!" tabindex="-1"><img src="https://raw.githubusercontent.com/tulioalberto/tulioalberto/main/assets/icon-build.svg" height="21" /></a> What I Build
 
